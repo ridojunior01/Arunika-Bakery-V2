@@ -33,3 +33,4 @@ server/data/uploads/
 server/data/backup/
 
 .vercel
+.env*
